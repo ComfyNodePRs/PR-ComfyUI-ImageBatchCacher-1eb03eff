@@ -1,0 +1,18 @@
+[project]
+name = "image-batch-cacher"
+description = "ComfyUI custom node pack for disk-backed raw IMAGE batch checkpoints in multistage workflows."
+authors = [
+    { name = "boobkake22", email = "boobkake22@gmail.com" }
+]
+version = "0.6.1"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/boobkake22/ComfyUI-ImageBatchCacher"
+"Bug Tracker" = "https://github.com/boobkake22/ComfyUI-ImageBatchCacher/issues"
+
+[tool.comfy]
+PublisherId = "boobkake22"
+DisplayName = "Image Batch Cacher"
+Icon = ""
